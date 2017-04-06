@@ -22,12 +22,9 @@ Once you have downloaded and installed your Virtual Machine software, it's time 
 * Give a name for your  new virtual machine, and select where you would like this machine to be located on your system. Click "Next".
 * Tell it how much RAM you would like to allocate. **4096MB** Minimum is recommended, though 2048MB will work. Click "next".
 * If you would like to have access to the internet, click on the drop down menu and select "Ext". If you do not wish/ nor need internet, do not worry about this step. "click next".
+* Next, choose where you would like your new virtual machine to sit in your system, and establish how much disc space should be camped for your VM. I recommend at least 10GB of Hard Disc Space. Click "next". 
+*At this point, you want to select the option that allows you select a disc image. select your Ubuntu disc image. Click "next" and then select "finish"
 
 
-### Step 3.)
-
-### Step 4.)
-
-### Step 5.)
 
 
