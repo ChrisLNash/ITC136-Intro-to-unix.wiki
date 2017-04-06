@@ -15,6 +15,15 @@ Some key **notes:** make sure that you allocate _at least_ the recommended memor
 * Min. RAM alloaction: 4096MB
 * Recommended Hard Drive Space: 10-20 GB.
 
+### Creating a new VM.
+Once you have downloaded and installed your Virtual Machine software, it's time to install the Ubuntu disc image that we downloaded previously. **Note:** from this time forward, I will be referring to these steps as if you have Hyper-V as your VM. Other VM's should operate similarly:
+
+* Click on "New" and then in the drop down, select "Virtual Machine..."
+* Give a name for your  new virtual machine, and select where you would like this machine to be located on your system. Click "Next".
+* Tell it how much RAM you would like to allocate. **4096MB** Minimum is recommended, though 2048MB will work. Click "next".
+* If you would like to have access to the internet, click on the drop down menu and select "Ext". If you do not wish/ nor need internet, do not worry about this step. "click next".
+
+
 ### Step 3.)
 
 ### Step 4.)
