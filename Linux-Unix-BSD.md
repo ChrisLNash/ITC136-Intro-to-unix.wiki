@@ -52,11 +52,16 @@
 
 #### OpenBSD
 
+##Embedded Systems
+* Android -> Linux
+* iOS -> BSD
+
  
 ## Dev Culture 
 * Debian has a community culture, which has a philosophy of "Militantly Free tech support". 
 
 ## Testing & Development
+
 
 ## History of Git
 
